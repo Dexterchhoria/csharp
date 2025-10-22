@@ -1,0 +1,53 @@
+# C# / .NET build outputs
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+[Rr]eleases/
+[xX]64/
+[xX]86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+# NuGet Packages folder - if used
+packages/
+# Uncomment if you have local packages
+# *.snupkg
+
+# Logs / caches
+*.log
+*.cache
+*.ilk
+*.pdb
+*.obj
+*.pch
+
+# Test results
+TestResult*/
+*.trx
+*.coverage*
+
+# Others
+[Bb]in*/
+[Tt]emp*/
+*.db
+*.opendb
+*.deploy*
+
+# OS generated files
+.DS_Store
+Thumbs.db
